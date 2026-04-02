@@ -1,0 +1,12 @@
+[
+  "tests/test_api.py::test_blocked_input",
+  "tests/test_api.py::test_chunks",
+  "tests/test_api.py::test_empty_text",
+  "tests/test_api.py::test_fake_pdf",
+  "tests/test_api.py::test_home",
+  "tests/test_api.py::test_long_text",
+  "tests/test_api.py::test_multiple_requests",
+  "tests/test_api.py::test_no_file",
+  "tests/test_api.py::test_response_structure",
+  "tests/test_api.py::test_valid_text"
+]
