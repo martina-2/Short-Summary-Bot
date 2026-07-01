@@ -41,6 +41,8 @@ async def summarize_pdf(file: UploadFile = File(...)):
         file.file.seek(0)
         text = read_pdf_images(file.file)
 
+    text_length = len(text)
+
     is_safe, message = validate_input(text)
     if not is_safe:
         return SummaryResponse(summary=message, chunks=0, language="unknown", text_length=0)
@@ -63,5 +65,5 @@ async def summarize_pdf(file: UploadFile = File(...)):
         summary=final_summary,
         chunks=len(chunks),
         language="auto",
-        text_length=len(text)
+        text_length=text_length
     )
